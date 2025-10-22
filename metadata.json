@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Time-Travel Photo Booth",
+  "description": "A futuristic photo booth that uses AI to transport your face into historical scenes. Capture your photo, choose an era, and let Gemini create a unique time-travel portrait. You can then edit your creation with simple text prompts or use the Image Analyzer to learn more about any photo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
